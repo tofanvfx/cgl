@@ -1,4 +1,4 @@
-const categories = [
+export const categories = [
   {
     id: "parts_of_speech",
     phase: "English",
@@ -1599,14 +1599,336 @@ const categories = [
         text: "The 'Tillana' composition usually features lyrics that are:",
         options: ["Deep philosophical poetry","Nonsense syllables and rhythmic bols (like ta-dhim, tom)","Stories of kings","Vedic mantras"],
         answer: 1,
-        explanation: "Tillanas are primarily musical and rhythmic, using meaningless but beautiful syllables to enhance the pure dance."
+        explanation: "The Margazhi (Margashirsha) season in Chennai features thousands of Bharatanatyam and music performances."
       },
       {
         level: "Intermediate",
-        text: "Which famous festival in Chennai, held every December, is the biggest platform for Bharatanatyam and Carnatic music?",
-        options: ["Khajuraho Dance Festival","Margazhi Festival","Konark Dance Festival","Elephanta Festival"],
+        text: "Rukmini Devi Arundale is the exponent of which of the following Indian classical dance forms?",
+        options: ["Bharatanatyam", "Manipuri", "Sattriya", "Odissi"],
+        answer: 0,
+        explanation: "Rukmini Devi Arundale is a famous Bharatanatyam dancer."
+      },
+      {
+        level: "Intermediate",
+        text: "Sharmila Biswas, who was awarded the ‘Best Choreography Award’ in 1998 by the Ministry of Information and Broadcasting, represents which of the following classical dance forms?",
+        options: ["Manipuri", "Odissi", "Kathakali", "Kathak"],
         answer: 1,
-        explanation: "The Margazhi (Margashirsha) season in Chennai features thousands of Bharatanatyam and music performances."
+        explanation: "Sharmila Biswas is a renowned Odissi dancer."
+      },
+      {
+        level: "Intermediate",
+        text: "Who among the following Kathak dancers of India founded the KADAMB Centre for Dance in 1964?",
+        options: ["Shovana Narayan", "Sitara Devi", "Rohini Bhate", "Kumudini Lakhia"],
+        answer: 3,
+        explanation: "Kumudini Lakhia founded the Kadamb Centre for Dance in Ahmedabad."
+      },
+      {
+        level: "Intermediate",
+        text: "Who among the following was a Padma Bhushan awardee, legendary Bharatanatyam exponent, theosophist and founder of the Kalakshetra Dance School?",
+        options: ["Sonal Mansingh", "Saroja Vaidyanathan", "Rukmini Devi Arundale", "Mallika Sarabhai"],
+        answer: 2,
+        explanation: "Rukmini Devi Arundale founded the Kalakshetra Foundation in Chennai."
+      },
+      {
+        level: "Intermediate",
+        text: "Aditi Mangal Das was conferred the Mahari Award for dance in 2022 for which of the following dance forms?",
+        options: ["Kathak", "Odissi", "Manipuri", "Bharatanatyam"],
+        answer: 0,
+        explanation: "Aditi Mangaldas is a renowned Kathak dancer and choreographer."
+      },
+      {
+        level: "Intermediate",
+        text: "Who was given the title of 'Hanjaba' by the Maharaj of Manipur for reviving Manipuri dance?",
+        options: ["Darshana Jhaveri", "Bipin Singh", "Charu Malhar", "Kalavati Devi"],
+        answer: 1,
+        explanation: "Guru Bipin Singh was given the title 'Hanjaba' by the Maharaja of Manipur."
+      },
+      {
+        level: "Intermediate",
+        text: "'Kalasam' is a dance sequence in which of the following classical dances of India?",
+        options: ["Kathak", "Kathakali", "Bharatanatyam", "Manipuri"],
+        answer: 1,
+        explanation: "Kalasam is a pure dance sequence in Kathakali."
+      },
+      {
+        level: "Intermediate",
+        text: "The National Nritya Shiromani Award 2022 was awarded to Aparna Satheesan for which of the following dance forms?",
+        options: ["Bharatanatyam", "Kuchipudi", "Kathakali", "Odissi"],
+        answer: 1,
+        explanation: "Aparna Satheesan won the award for her contributions to Kuchipudi."
+      },
+      {
+        level: "Intermediate",
+        text: "Padma Shri and Padma Bhushan awardee, Yamini Krishnamurthy is renowned for Bharatanatyam and which of the following dances?",
+        options: ["Kathak", "Manipuri", "Kuchipudi", "Odissi"],
+        answer: 2,
+        explanation: "She is renowned for both Bharatanatyam and Kuchipudi."
+      },
+      {
+        level: "Intermediate",
+        text: "Which of the following personalities is a famous Bharatanatyam dancer?",
+        options: ["Birju Maharaj", "Padma Subrahmanyam", "Naik Siddiqui", "Saswati Sen"],
+        answer: 1,
+        explanation: "Dr. Padma Subrahmanyam is a legendary Bharatanatyam dancer and scholar."
+      },
+      {
+        level: "Intermediate",
+        text: "Kathakali, one of the classical dances of India, is predominantly performed in which of the following states of India?",
+        options: ["Assam", "Manipur", "Uttar Pradesh", "Kerala"],
+        answer: 3,
+        explanation: "Kathakali originated in the southern state of Kerala."
+      },
+      {
+        level: "Intermediate",
+        text: "The efforts of Siddhendra Yogi have brought glory to the dance form called ______.",
+        options: ["Mohiniyattam", "Kathakali", "Bharatanatyam", "Kuchipudi"],
+        answer: 3,
+        explanation: "Siddhendra Yogi codified and systematized Kuchipudi in the 17th century."
+      },
+      {
+        level: "Intermediate",
+        text: "Who among the following classical dancers was rewarded with the Padma Vibhushan Award in 2003?",
+        options: ["Sonal Mansingh", "Kumudini Lakhia", "Shovana Narayan", "Sunayana Hazarilal"],
+        answer: 0,
+        explanation: "Sonal Mansingh received the Padma Vibhushan in 2003."
+      },
+      {
+        level: "Intermediate",
+        text: "In 2018, Google Doodle celebrated the 100th birthday of Mrinalini Sarabhai. She is an exponent of which of the following dance forms?",
+        options: ["Bharatanatyam and Kathakali", "Yakshagana", "Odissi and Kathak", "Kuchipudi and Bharatanatyam"],
+        answer: 0,
+        explanation: "She was a renowned exponent of Bharatanatyam and Kathakali."
+      },
+      {
+        level: "Intermediate",
+        text: "Bharatanatyam expresses South Indian religious themes and spiritual ideas of _______.",
+        options: ["Sufism", "Jainism", "Shaivism", "Buddhism"],
+        answer: 2,
+        explanation: "It heavily features themes related to Lord Shiva (Shaivism) and other Hindu deities."
+      },
+      {
+        level: "Intermediate",
+        text: "Who was the first Odissi dancer from Odisha to receive Padma Vibhushan?",
+        options: ["Sonal Mansingh", "Sanjukta Panigrahi", "Kelucharan Mohapatra", "Madhvi Mudgal"],
+        answer: 2,
+        explanation: "Guru Kelucharan Mohapatra was the first person from Odisha to receive the Padma Vibhushan (2000)."
+      },
+      {
+        level: "Intermediate",
+        text: "Kamalini and Nalini Asthana were conferred the Padma Shri in 2022 for which of the following?",
+        options: ["For teaching and propagating Kathak globally", "For taking Indian cuisine to the world", "For disaster relief work in Gujarat", "For specialising in the study of Indian society"],
+        answer: 0,
+        explanation: "The Asthana sisters received the award for their contributions to Kathak."
+      },
+      {
+        level: "Intermediate",
+        text: "Padma Bhushan awardee, Alarmel Velli, who is renowned for Bharatanatyam, is also an exponent of which of the following dance forms?",
+        options: ["Odissi", "Kuchipudi", "Kathak", "Mohiniyattam"],
+        answer: 0,
+        explanation: "Alarmel Valli also learned and performs Odissi."
+      },
+      {
+        level: "Intermediate",
+        text: "Kathak is found in three distinct forms, called ‘gharanas’, named after the cities where the Kathak dance tradition evolved. Name those three cities.",
+        options: ["Banaras, Ayodhya, Lucknow", "Ayodhya, Prayagraj, Jaipur", "Jaipur, Benaras, Lucknow", "Prayagraj, Thiruvananthpuram, Surat"],
+        answer: 2,
+        explanation: "The three main gharanas of Kathak are Jaipur, Benaras, and Lucknow."
+      },
+      {
+        level: "Intermediate",
+        text: "The Jagannath Temple in Puri depicts which Indian classical dance form?",
+        options: ["Kuchipudi", "Bharatanatyam", "Kathak", "Odissi"],
+        answer: 3,
+        explanation: "Odissi dance sculptures are famously found in temples of Odisha like the Jagannath Temple."
+      },
+      {
+        level: "Intermediate",
+        text: "Padma Shri, Padma Bhushan and Padma Vibushan awardee, Guru Kelucharan Mohapatra, was instrumental in reviving which of the following classical dances?",
+        options: ["Odissi", "Kuchipudi", "Bharatanatyam", "Manipuri"],
+        answer: 0,
+        explanation: "He is one of the foundational figures who revived Odissi."
+      },
+      {
+        level: "Intermediate",
+        text: "Guru Bipin Singh, a Nrityacharya awardee, Sangeet Natak Akademi awardee and Kalidas Samman awardee, was renowned for promoting which classical dance form?",
+        options: ["Manipuri", "Kuchipudi", "Odissi", "Kathak"],
+        answer: 0,
+        explanation: "Guru Bipin Singh was a legendary figure in Manipuri dance."
+      },
+      {
+        level: "Intermediate",
+        text: "Who was hailed as a resident dancer of Tirumala Tirupati Devasthanam for her unique contribution to the promotion of classical dance forms?",
+        options: ["Uma Sharma", "Rukmini Devi", "Yamini Krishnamurthy", "Ragini Devi"],
+        answer: 2,
+        explanation: "Yamini Krishnamurthy was honored with the title 'Asthana Nartaki' (resident dancer) of the Tirumala Tirupati Devasthanam."
+      },
+      {
+        level: "Intermediate",
+        text: "Narthaki Nataraj, Padma Shri awardee in 2019, was conferred this award for which of the following contributions?",
+        options: ["Popularizing Indian cuisine in the world", "Specialising in Indian knowledge system, Nyayshastra", "Bringing the women empowerment through agriculture", "Overcoming social exclusion through Bharatanatyam dance performances"],
+        answer: 3,
+        explanation: "Narthaki Nataraj is the first transgender woman to receive the Padma Shri in India for her dance."
+      },
+      {
+        level: "Intermediate",
+        text: "‘Alarippu’ is a dance piece from which of the following classical dances of India?",
+        options: ["Bharatanatyam", "Kathakali", "Odissi", "Kathak"],
+        answer: 0,
+        explanation: "Alarippu is the traditional invocatory piece in a Bharatanatyam recital."
+      },
+      {
+        level: "Intermediate",
+        text: "Ishwari Prasad is associated with which of the following Indian classical dances?",
+        options: ["Manipuri", "Kathak", "Kathakali", "Bharatanatyam"],
+        answer: 1,
+        explanation: "Ishwari Prasad is considered the founder of the Lucknow Gharana of Kathak."
+      },
+      {
+        level: "Intermediate",
+        text: "Guru Shashadhar Acharya was awarded the Padma Shri in 2020 for his contribution in which of the following fields?",
+        options: ["musical instrument playing", "classical dance", "folk dance", "Hindustani classical singing"],
+        answer: 2,
+        explanation: "He received it for Chhau dance, which is often categorized as a folk or semi-classical dance."
+      },
+      {
+        level: "Intermediate",
+        text: "Sonal Mansingh, Padma Bhushan and Padma Vibhushan awardee, is an accomplished dancer of which of the following dances in addition to the Bharatanatyam?",
+        options: ["Kathak", "Sattriya", "Kathakali", "Odissi"],
+        answer: 3,
+        explanation: "She is a leading exponent of both Bharatanatyam and Odissi."
+      },
+      {
+        level: "Intermediate",
+        text: "‘Mati-Akhora’ is associated with which of the following classical dances of India?",
+        options: ["Kathakali", "Kathak", "Sattriya", "Odissi"],
+        answer: 2,
+        explanation: "Mati Akhora are the basic exercises and foundational grammar of Sattriya dance."
+      },
+      {
+        level: "Intermediate",
+        text: "Urmila Satyanarayanan is an exponent of which Indian classical dance form?",
+        options: ["Bharatanatyam", "Kathak", "Manipuri", "Sattriya"],
+        answer: 0,
+        explanation: "Urmila Satyanarayanan is a celebrated Bharatanatyam dancer."
+      },
+      {
+        level: "Intermediate",
+        text: "Padmaja Reddy, who was conferred the Padma Shri in 2022, is renowned for which of the following dance forms?",
+        options: ["Kuchipudi", "Odissi", "Bharatanatyam", "Kathak"],
+        answer: 0,
+        explanation: "Dr. Padmaja Reddy is an exponent of Kuchipudi."
+      },
+      {
+        level: "Intermediate",
+        text: "Theoretical foundations of Bharatanatyam have been found in which of these Shastras?",
+        options: ["Arth Shastra", "Vaimānika Shastra", "Dharma Shastra", "Natya Shastra"],
+        answer: 3,
+        explanation: "The Natya Shastra by Bharata Muni forms the foundation of Bharatanatyam and other classical arts."
+      },
+      {
+        level: "Intermediate",
+        text: "Ramkrishna Talukdar received the Sangeet Natak Akademi Award in 2018 for his contribution to the Sattriya dance form. To which state does this dance form belong?",
+        options: ["West Bengal", "Assam", "Meghalaya", "Jharkhand"],
+        answer: 1,
+        explanation: "Sattriya is the classical dance form of Assam."
+      },
+      {
+        level: "Intermediate",
+        text: "Padma Bhushan awardee, Guru Vempati Chinna Satyam, was a renowned guru for which of the following classical dance forms?",
+        options: ["Kathakali", "Kathak", "Odissi", "Kuchipudi"],
+        answer: 3,
+        explanation: "Guru Vempati Chinna Satyam systematized Kuchipudi and established the Kuchipudi Art Academy in Chennai."
+      },
+      {
+        level: "Intermediate",
+        text: "Celebrated every year, the Guru Kelucharan Mohapatra Award festival is named after the famous classical dancer of which of the following dance forms?",
+        options: ["Mohiniyattam", "Kuchipudi", "Kathak", "Odissi"],
+        answer: 3,
+        explanation: "Guru Kelucharan Mohapatra is a legendary figure in Odissi dance."
+      },
+      {
+        level: "Intermediate",
+        text: "Lai Haraoba is the earliest form of which of the following classical dances of India?",
+        options: ["Manipuri", "Mohiniyattam", "Sattriya", "Kathak"],
+        answer: 0,
+        explanation: "Lai Haraoba is a ritualistic festival that formed the foundation for classical Manipuri dance."
+      },
+      {
+        level: "Intermediate",
+        text: "The “Nalacharitam” play is associated with which Indian dance form?",
+        options: ["Odissi", "Kathakali", "Sattriya", "Kathak"],
+        answer: 1,
+        explanation: "Nalacharitam is one of the most famous and romantic plays in the Kathakali repertoire."
+      },
+      {
+        level: "Intermediate",
+        text: "Who was the founder of Benaras Gharana of Kathak?",
+        options: ["Shambhu Maharaj", "Raja Chakradhar Singh", "Ishwari Prasad", "Janaki Prasad"],
+        answer: 3,
+        explanation: "Janaki Prasad is considered the founder of the Benaras Gharana of Kathak."
+      },
+      {
+        level: "Intermediate",
+        text: "Sangeet Natak Akademi Award (Akademi Puraskar) for the year 2020 was awarded to Meenakshi Chitharanjan for her contribution to which of the following?",
+        options: ["Odissi", "Kuchipudi", "Bharatanatyam", "Manipuri"],
+        answer: 2,
+        explanation: "Meenakshi Chitharanjan is an exponent of the Pandanallur style of Bharatanatyam."
+      },
+      {
+        level: "Intermediate",
+        text: "Vajira Chitrasena of Sri Lanka was conferred the Padma Shri award 2020 for which of the following?",
+        options: ["Enriching India-Sri Lanka ties through Indian classical music", "Enriching India-Sri Lanka ties through Indian classical dance", "Enriching India- Sri Lanka ties through social work", "Enriching India- Sri Lanka ties through education"],
+        answer: 1,
+        explanation: "Vajira Chitrasena helped foster ties through dance."
+      },
+      {
+        level: "Intermediate",
+        text: "'Vazhuvoor' is one of the styles of which Indian classical dance form?",
+        options: ["Bharatanatyam", "Kathakali", "Kathak", "Mohiniyattam"],
+        answer: 0,
+        explanation: "Vazhuvoor is a prominent style (bani) in Bharatanatyam."
+      },
+      {
+        level: "Intermediate",
+        text: "Akham Lakshmi Devi, a recipient of the Sangeet Natak Akademi award, is renowned for which of the following dances?",
+        options: ["Kathak", "Odissi", "Sattriya", "Manipuri"],
+        answer: 3,
+        explanation: "Akham Lakshmi Devi is a well-known Manipuri dancer."
+      },
+      {
+        level: "Intermediate",
+        text: "Guru Bipin Singh is associated with which of these dance forms?",
+        options: ["Kathak", "Odissi", "Manipuri", "Kathakali"],
+        answer: 2,
+        explanation: "Guru Bipin Singh was a central figure in Manipuri dance."
+      },
+      {
+        level: "Intermediate",
+        text: "Mrinalini Vikram Sarabhai, the Bharatanatyam legend, was also recognised for which of the following dance forms?",
+        options: ["Odissi", "Kuchipudi", "Kathak", "Kathakali"],
+        answer: 3,
+        explanation: "She was an exponent of both Bharatanatyam and Kathakali."
+      },
+      {
+        level: "Intermediate",
+        text: "Mohiniyattam is associated with which of the following traditional dance styles?",
+        options: ["Samapadam", "Tribhanga", "Chowk", "Lasya style"],
+        answer: 3,
+        explanation: "Mohiniyattam is characterized by the graceful, soft, and feminine 'Lasya' style."
+      },
+      {
+        level: "Intermediate",
+        text: "In which year was the National Institute of Kathak Dance established?",
+        options: ["1964", "1961", "1954", "1969"],
+        answer: 0,
+        explanation: "Kathak Kendra (National Institute of Kathak Dance) was established in 1964 in New Delhi."
+      },
+      {
+        level: "Intermediate",
+        text: "Kelucharan Mohapatra was an exponent of which of the following categories of dance?",
+        options: ["Kuchipudi", "Manipuri", "Bharatanatyam", "Odissi"],
+        answer: 3,
+        explanation: "He was a maestro of Odissi dance."
       }
 ]
   },
@@ -1766,208 +2088,3 @@ const categories = [
 ];
 
 
-const state = {
-  categoryId: categories[0].id,
-  questionIndex: 0,
-  answers: {},
-};
-
-const categoryList = document.querySelector("#categoryList");
-const categoryOverview = document.querySelector("#categoryOverview");
-const pageTitle = document.querySelector("#pageTitle");
-const questionNumber = document.querySelector("#questionNumber");
-const questionLevel = document.querySelector("#questionLevel");
-const questionIcon = document.querySelector("#questionIcon");
-const questionCategory = document.querySelector("#questionCategory");
-const questionText = document.querySelector("#questionText");
-const optionsGrid = document.querySelector("#optionsGrid");
-const feedback = document.querySelector("#feedback");
-const progressFill = document.querySelector("#progressFill");
-const previousButton = document.querySelector("#previousButton");
-const nextButton = document.querySelector("#nextButton");
-const resetButton = document.querySelector("#resetButton");
-const answeredCount = document.querySelector("#answeredCount");
-const accuracyRate = document.querySelector("#accuracyRate");
-
-function getActiveCategory() {
-  return categories.find((category) => category.id === state.categoryId);
-}
-
-function getAnswerKey(categoryId, questionIndex) {
-  return `${categoryId}-${questionIndex}`;
-}
-
-function renderCategoryList() {
-  const phases = ["English", "Reasoning", "Maths", "GS/GK"];
-  const grouped = {};
-  phases.forEach(p => grouped[p] = categories.filter(c => c.phase === p));
-
-  let html = "";
-  phases.forEach((phase, index) => {
-    const phaseCats = grouped[phase];
-    if (!phaseCats.length) return;
-
-    // Check if the current selected category is in this phase, to expand it by default
-    const isActivePhase = phaseCats.some(c => c.id === state.categoryId);
-    const expandedClass = isActivePhase ? " expanded" : "";
-
-    html += `
-      <div class="phase-group${expandedClass}">
-        <button class="phase-header" type="button">
-          <span>Phase ${index + 1}: ${phase}</span>
-          <span class="chevron" aria-hidden="true">▼</span>
-        </button>
-        <div class="phase-content">
-          ${phaseCats.map(category => {
-            const activeClass = category.id === state.categoryId ? " active" : "";
-            return `
-              <button class="category-button${activeClass}" type="button" data-category-id="${category.id}">
-                <span class="category-icon" style="background:${category.color}">${category.short}</span>
-                <span class="category-copy">
-                  <strong>${category.name}</strong>
-                  <span>${category.description}</span>
-                </span>
-                <span class="category-count">${category.questions.length}</span>
-              </button>
-            `;
-          }).join("")}
-        </div>
-      </div>
-    `;
-  });
-  categoryList.innerHTML = html;
-}
-
-function renderOverview() {
-  const phases = ["English", "Reasoning", "Maths", "GS/GK"];
-  const colors = ["#1f7a8c", "#6f5cc2", "#d97904", "#2f9e44"];
-  categoryOverview.innerHTML = phases
-    .map(
-      (phase, i) => {
-        const count = categories.filter(c => c.phase === phase).reduce((acc, c) => acc + c.questions.length, 0);
-        return `
-        <div class="overview-tile">
-          <span style="background:${colors[i]}">P${i+1}</span>
-          <strong>${phase}</strong>
-          <p>${count} questions ready</p>
-        </div>
-      `;
-      }
-    )
-    .join("");
-}
-
-function renderQuestion() {
-  const category = getActiveCategory();
-  const question = category.questions[state.questionIndex];
-  const answerKey = getAnswerKey(category.id, state.questionIndex);
-  const selectedAnswer = state.answers[answerKey];
-  const progress = ((state.questionIndex + 1) / category.questions.length) * 100;
-
-  pageTitle.textContent = `${category.name} Practice Questions`;
-  questionNumber.textContent = `Question ${state.questionIndex + 1} of ${category.questions.length}`;
-  questionLevel.textContent = question.level;
-  questionIcon.textContent = category.short;
-  questionIcon.style.background = category.color;
-  questionCategory.textContent = category.name;
-  questionText.textContent = question.text;
-  progressFill.style.width = `${progress}%`;
-  previousButton.disabled = state.questionIndex === 0;
-  nextButton.textContent =
-    state.questionIndex === category.questions.length - 1 ? "Finish" : "Next >";
-
-  optionsGrid.innerHTML = question.options
-    .map((option, index) => {
-      let resultClass = "";
-      if (selectedAnswer !== undefined) {
-        if (index === question.answer) resultClass = " correct";
-        if (index === selectedAnswer && index !== question.answer) resultClass = " incorrect";
-      }
-
-      return `
-        <button class="option-button${resultClass}" type="button" data-option-index="${index}">
-          <span class="option-letter">${String.fromCharCode(65 + index)}</span>
-          <span>${option}</span>
-        </button>
-      `;
-    })
-    .join("");
-
-  if (selectedAnswer === undefined) {
-    feedback.textContent = "Choose an answer to check your response.";
-  } else if (selectedAnswer === question.answer) {
-    feedback.textContent = `Correct. ${question.explanation}`;
-  } else {
-    feedback.textContent = `Not quite. ${question.explanation}`;
-  }
-}
-
-function renderStats() {
-  const answerEntries = Object.entries(state.answers);
-  const totalAnswered = answerEntries.length;
-  const correctAnswers = answerEntries.filter(([key, selected]) => {
-    const [categoryId, index] = key.split("-");
-    const category = categories.find((item) => item.id === categoryId);
-    return category.questions[Number(index)].answer === selected;
-  }).length;
-
-  answeredCount.textContent = totalAnswered;
-  accuracyRate.textContent = totalAnswered === 0 ? "0%" : `${Math.round((correctAnswers / totalAnswered) * 100)}%`;
-}
-
-function renderApp() {
-  renderCategoryList();
-  renderOverview();
-  renderQuestion();
-  renderStats();
-}
-
-categoryList.addEventListener("click", (event) => {
-  const header = event.target.closest(".phase-header");
-  if (header) {
-    header.closest(".phase-group").classList.toggle("expanded");
-    return;
-  }
-
-  const button = event.target.closest("[data-category-id]");
-  if (!button) return;
-
-  state.categoryId = button.dataset.categoryId;
-  state.questionIndex = 0;
-  renderApp();
-});
-
-optionsGrid.addEventListener("click", (event) => {
-  const button = event.target.closest("[data-option-index]");
-  if (!button) return;
-
-  const answerKey = getAnswerKey(state.categoryId, state.questionIndex);
-  state.answers[answerKey] = Number(button.dataset.optionIndex);
-  renderApp();
-});
-
-previousButton.addEventListener("click", () => {
-  state.questionIndex = Math.max(0, state.questionIndex - 1);
-  renderApp();
-});
-
-nextButton.addEventListener("click", () => {
-  const category = getActiveCategory();
-  if (state.questionIndex === category.questions.length - 1) {
-    const currentIndex = categories.findIndex((item) => item.id === state.categoryId);
-    const nextCategory = categories[(currentIndex + 1) % categories.length];
-    state.categoryId = nextCategory.id;
-    state.questionIndex = 0;
-  } else {
-    state.questionIndex += 1;
-  }
-  renderApp();
-});
-
-resetButton.addEventListener("click", () => {
-  state.answers = {};
-  state.questionIndex = 0;
-  renderApp();
-});
-
-renderApp();

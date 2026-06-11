@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practice Questions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar" aria-label="Question categories">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">PQ</div>
+          <div>
+            <p>Practice</p>
+            <strong>Questions</strong>
+          </div>
+        </div>
+
+        <nav class="category-list" id="categoryList"></nav>
+
+        <section class="quick-stats" aria-label="Practice summary">
+          <div>
+            <span id="answeredCount">0</span>
+            <p>Answered</p>
+          </div>
+          <div>
+            <span id="accuracyRate">0%</span>
+            <p>Accuracy</p>
+          </div>
+        </section>
+      </aside>
+
+      <section class="practice-panel">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Daily practice set</p>
+            <h1 id="pageTitle">English Practice Questions</h1>
+          </div>
+          <button class="ghost-button" id="resetButton" type="button" title="Reset progress">Reset</button>
+        </header>
+
+        <section class="category-overview" id="categoryOverview" aria-label="Category overview"></section>
+
+        <section class="question-workspace" aria-live="polite">
+          <div class="question-meta">
+            <span id="questionNumber">Question 1 of 5</span>
+            <span id="questionLevel">Beginner</span>
+          </div>
+
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+
+          <article class="question-card">
+            <div class="question-icon" id="questionIcon" aria-hidden="true"></div>
+            <div class="question-content">
+              <p class="question-category" id="questionCategory">English</p>
+              <h2 id="questionText"></h2>
+              <div class="options-grid" id="optionsGrid"></div>
+              <p class="feedback" id="feedback"></p>
+            </div>
+          </article>
+
+          <div class="action-row">
+            <button class="secondary-button" id="previousButton" type="button">
+              <span aria-hidden="true">&lt;</span>
+              Previous
+            </button>
+            <button class="primary-button" id="nextButton" type="button">
+              Next
+              <span aria-hidden="true">&gt;</span>
+            </button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
